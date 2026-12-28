@@ -12,5 +12,4 @@ steps:
 uses: actions/setup-java@v3
 with:
 distribution: 'temurin'
-  
 java-version: '17
